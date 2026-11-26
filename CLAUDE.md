@@ -12,7 +12,7 @@ A static GitHub Pages site (custom domain `mapas.citmovucuenca.com`, via `CNAME`
 
 Every folder here is **build output**. The source lives in the sibling repo `C:\movidata` (`frontend/publico/<name>/`). Never edit `assets/*.js|css` or `data/*` by hand: change the source there, rebuild, and copy the result here.
 
-- `sp01/`, `sp02/`, `sp04/`, `sp05/`, `sp08/`: Vite + React + MapLibre maps that reuse the main viewer's `src/` modules. Each reads its precomputed `data/*.json|geojson` instead of calling the API.
+- `sp01/`, `sp02/`, `sp04/`, `sp05/`: Vite + React + MapLibre maps that reuse the main viewer's `src/` modules. Each reads its precomputed `data/*.json|geojson` instead of calling the API.
 - `historico/salud-publica/`, `historico/cambio-climatico/`, `historico/equidad/`: each axis's "Histórico" block as a static page (`data/historico.json`). They take query params for the metric and granularity, such as `?m=SP02&t=mes` or `?m=CC03&t=anio`.
 - The `movidata` repo has three skills for this flow: `crear-mapa-publico` covers the source side, `publicar-mapa-publico` covers publishing here and `publicar-mapa-wordpress` links a new map from its WordPress axis page.
 
@@ -20,7 +20,7 @@ Updating a page, run from `C:\movidata\frontend` with the stack running:
 
 ```powershell
 python scripts/generar-<código>-publico.py --desde 2019 --hasta 2025   # regenerate the data (see each publico/<name>/README.md)
-npm run build:publico -- <name>        # e.g. sp08, historico-equidad → publico/<name>/dist/
+npm run build:publico -- <name>        # e.g. sp05, historico-equidad → publico/<name>/dist/
 ```
 
 (`build:sp01`, `build:sp02`, `build:sp04` and `build:sp05` also exist as legacy aliases.)

@@ -28,9 +28,6 @@ datos, se compila y se copia el resultado (ver «Publicar o actualizar una pági
   la regla de punto negro de la ANT en cada año natural, con su círculo de 100 m coloreado por P,
   con o sin incidentes, de `frontend/publico/sp06/` (ver su `README.md`). Solo intersecciones de
   la red vial con recuentos agregados: ningún siniestro ni persona.
-- `sp08/`: las acciones de fiscalización de tránsito (operativos cumplidos) agregadas por
-  ubicación, sin direcciones escritas por los agentes, responsables ni observaciones, de
-  `frontend/publico/sp08/` (ver su `README.md`).
 - `cc07/`: «Árboles por kilómetro», la tarjeta CC06 de WordPress (arbolado en vías): los árboles
   por km de vía de cada parroquia, los árboles del inventario de la EMAC como puntos y su mapa de
   calor, con filtros de área, parroquia y calle; de `frontend/publico/cc07/` (ver su `README.md`).
@@ -73,7 +70,7 @@ del repositorio `movidata`.
 1. Desde `frontend/` del repositorio `movidata`, con la pila levantada, regenera los datos
    (`python scripts/generar-<código>-publico.py --api http://127.0.0.1 --desde 2019 --hasta 2025`,
    si la página tiene script) y compila: `npm run build:publico -- <carpeta de publico/>`
-   (p. ej. `sp08`, `historico-equidad`).
+   (p. ej. `sp05`, `historico-equidad`).
 2. Borra la carpeta de aquí, si ya existía, y copia en su lugar `frontend/publico/<…>/dist/`. Los
    nombres de los assets cambian en cada compilación y los viejos quedarían colgando.
 3. Añade el botón de volver (la compilación lo pierde):
